@@ -1,6 +1,4 @@
-Welcome to the node-weixin-auth wiki!
-
-1. 关于**accessToken**的管理
+关于**accessToken**的使用
 
 对于每个`app`配置对象所对应的`access Token`，`node-weixin-auth`接口在调用`determine`方法成功后
  1. 会在`回调函数`里返回对应的`access Token`. 用于客户自己保存使用
